@@ -6,5 +6,5 @@ Simply implements the following features:
 
 1. It displays your current location. (Red Color)
 2. And displays the information on restaurants around current location.
-3. Map Long Touch Event -> Now Location Marker Move Event Location  -> Marker Touch Event -> Server Post
-4. Server Location Data POST
+3. Touching the map for a long time, it is shown in that position with a blue marker. 
+4. And touching the blue marker, restaurant information are sent to the server.
